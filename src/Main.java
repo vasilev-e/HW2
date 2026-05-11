@@ -42,6 +42,26 @@ System.out.println(frog);
 frog = frog + 4;
 System.out.println(frog);
 
+//Задача 6
+var boxer1Weight = 78.2;
+var boxer2Weight = 82.7;
+var boxersWeight = boxer1Weight + boxer2Weight;
+System.out.println("Общая масса боксеров " + boxersWeight + " кг");
+var boxersWeightDifference = boxer2Weight - boxer1Weight;
+System.out.println("Второй боксер тяжелее первого на  " + boxersWeightDifference + " кг");
+
+//Задача 7
+var boxersWeightDiff = boxer2Weight % boxer1Weight;
+System.out.println("Второй боксер тяжелее первого на  " + boxersWeightDiff + " кг");
+
+//Задача 8
+var workingTime = 640;
+var shiftTime = 8;
+var emploeesNumber = workingTime / shiftTime;
+System.out.println("Всего работников в компании " + emploeesNumber + " человек");
+emploeesNumber = emploeesNumber + 94;
+var workingTimeNew = emploeesNumber * shiftTime;
+System.out.println("Если в компании работает " + emploeesNumber + " человек, то всего " + workingTimeNew + " часов работы может быть поделено между сотрудниками");
 
     }
 }
